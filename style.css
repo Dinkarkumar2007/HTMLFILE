@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #e2e8f0;
+}
+
+
+/* 🔥 Glass Card */
+
+.card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(15px);
+    padding: 22px;
+    border-radius: 18px;
+    width: 320px;
+    max-width: 90%;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* 🧾 Input */
+
+input {
+    width: 92%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #020617;
+    color: white;
+    border: 1px solid #334155;
+}
+
+
+/* 🔘 Buttons */
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+
+/* Hover effect */
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #8b5cf6;
+}
+
+
+/* ✅ Correct */
+
+.correct {
+    background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+    box-shadow: 0 0 10px #22c55e;
+}
+
+
+/* ❌ Wrong */
+
+.wrong {
+    background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+    box-shadow: 0 0 10px #ef4444;
+}
+
+
+/* ➡️ Next Button */
+
+#nextBtn {
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+}
+
+
+/* ⏱️ Timer */
+
+#timer {
+    color: #38bdf8;
+    font-weight: bold;
+    text-shadow: 0 0 8px #38bdf8;
+}
+
+
+/* ❤️ Lives */
+
+#lives {
+    color: #fb7185;
+    font-size: 20px;
+    text-shadow: 0 0 10px #fb7185;
+}
+
+
+/* 🏆 Leaderboard */
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.08);
+    margin: 6px 0;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.02);
+}
+
+
+/* 📱 Mobile */
+
+@media (max-width: 400px) {
+    .card {
+        width: 90%;
+    }
+}

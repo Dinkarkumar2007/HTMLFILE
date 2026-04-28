@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quiz App Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 🔐 Login Screen -->
+    <div id="loginBox" class="card">
+        <h2>Enter Name</h2>
+        <input type="text" id="username" placeholder="Your Name">
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <!-- 🎮 Quiz Screen -->
+    <div id="quizBox" class="card" style="display:none;">
+        <h3 id="player"></h3>
+        <h4 id="timer">Time: 15</h4>
+        <h4 id="lives">❤️❤️❤️</h4>
+
+        <h2 id="question"></h2>
+        <div id="options"></div>
+
+        <button id="nextBtn">Next</button>
+        <p id="score"></p>
+    </div>
+
+    <!-- 🏆 Leaderboard -->
+    <div id="leaderboardBox" class="card" style="display:none;">
+        <h2>Leaderboard 🏆</h2>
+        <h3 id="rank"></h3>
+        <ul id="leaderboard"></ul>
+        <button onclick="location.reload()">Play Again</button>
+    </div>
+
+    <!-- 🔊 Sounds -->
+    <audio id="correctSound" src="sound1.mp3"></audio>
+    <audio id="wrongSound" src="sound2.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
